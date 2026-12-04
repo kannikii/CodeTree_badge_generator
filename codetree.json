@@ -1,0 +1,179 @@
+{
+ "schema": 2,
+ "date": "2026-12-05",
+ "timezone": "Asia/Seoul",
+ "source": {
+  "repo": "kannikii/PS",
+  "curriculum": "live"
+ },
+ "overall": {
+  "passed": 235,
+  "total": 1334,
+  "pct": 17.6
+ },
+ "display": {
+  "trail": 3,
+  "alias": "novice-high",
+  "level": "Novice High",
+  "name": "자료구조 알고리즘",
+  "mode": "auto",
+  "passed": 130,
+  "total": 242,
+  "pct": 53.7,
+  "is_current": false,
+  "lessons": "##############Oo#ooOOOO.######O..######....O........"
+ },
+ "trails": [
+  {
+   "trail": 1,
+   "alias": "novice-low",
+   "level": "Novice Low",
+   "name": "프로그래밍 기초",
+   "passed": 40,
+   "total": 396,
+   "pct": 10.1,
+   "lessons": 87
+  },
+  {
+   "trail": 2,
+   "alias": "novice-mid",
+   "level": "Novice Mid",
+   "name": "프로그래밍 연습",
+   "passed": 49,
+   "total": 241,
+   "pct": 20.3,
+   "lessons": 29
+  },
+  {
+   "trail": 3,
+   "alias": "novice-high",
+   "level": "Novice High",
+   "name": "자료구조 알고리즘",
+   "passed": 130,
+   "total": 242,
+   "pct": 53.7,
+   "lessons": 52
+  },
+  {
+   "trail": 4,
+   "alias": "intermediate-low",
+   "level": "Intermediate Low",
+   "name": "알고리즘 입문",
+   "passed": 16,
+   "total": 130,
+   "pct": 12.3,
+   "lessons": 19
+  },
+  {
+   "trail": 5,
+   "alias": "intermediate-mid",
+   "level": "Intermediate Mid",
+   "name": "알고리즘 기본",
+   "passed": 0,
+   "total": 176,
+   "pct": 0.0,
+   "lessons": 18
+  },
+  {
+   "trail": 6,
+   "alias": "intermediate-high",
+   "level": "Intermediate High",
+   "name": "알고리즘 실전",
+   "passed": 0,
+   "total": 149,
+   "pct": 0.0,
+   "lessons": 17
+  }
+ ],
+ "streak": {
+  "current": 0,
+  "best": 46,
+  "total": 76,
+  "first": "2026-07-19",
+  "last": "2026-11-29",
+  "recent_28": "1111111111111111111111000000"
+ },
+ "recent": {
+  "title": "길이 단위 환산하기",
+  "alias": "challenge-convert-length-units",
+  "trail": 1,
+  "lesson": "실수 입력",
+  "date": "2026-11-29"
+ },
+ "xp": {
+  "goal": 50,
+  "today": 0,
+  "total": 3860,
+  "goal_days": 1,
+  "best": 70,
+  "days": [
+   {
+    "date": "2026-11-22",
+    "xp": 10
+   },
+   {
+    "date": "2026-11-23",
+    "xp": 20
+   },
+   {
+    "date": "2026-11-24",
+    "xp": 10
+   },
+   {
+    "date": "2026-11-25",
+    "xp": 70
+   },
+   {
+    "date": "2026-11-26",
+    "xp": 20
+   },
+   {
+    "date": "2026-11-27",
+    "xp": 10
+   },
+   {
+    "date": "2026-11-28",
+    "xp": 10
+   },
+   {
+    "date": "2026-11-29",
+    "xp": 10
+   },
+   {
+    "date": "2026-11-30",
+    "xp": 0
+   },
+   {
+    "date": "2026-12-01",
+    "xp": 0
+   },
+   {
+    "date": "2026-12-02",
+    "xp": 0
+   },
+   {
+    "date": "2026-12-03",
+    "xp": 0
+   },
+   {
+    "date": "2026-12-04",
+    "xp": 0
+   },
+   {
+    "date": "2026-12-05",
+    "xp": 0
+   }
+  ]
+ },
+ "level": {
+  "level": 18,
+  "xp": 290,
+  "need": 390,
+  "pct": 74.4,
+  "total": 3860,
+  "stage": 5,
+  "stage_name": "나무",
+  "next_stage_level": 20
+ },
+ "warnings": []
+}
